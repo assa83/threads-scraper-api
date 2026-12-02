@@ -1,0 +1,14 @@
+{
+  "name": "threads-scraper-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Threads API without login in Python and JavaScript: search posts by keyword, posts and profiles of accounts, only-new monitoring. n8n workflow and MCP for AI agents.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node example.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^2.25.0"
+  }
+}
